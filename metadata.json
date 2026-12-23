@@ -1,0 +1,6 @@
+{
+  "name": "WILD EARTH — Wildlife Crisis Interactive Exhibition",
+  "description": "Every species has a story. Every action makes a difference. An interactive wildlife conservation documentary and digital museum exploring endangered species across Earth's biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
